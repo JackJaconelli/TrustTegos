@@ -1,0 +1,2351 @@
+
+<html>
+<title> Trust Family </title>
+<head>
+  <script src="Clock.js"></script>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="icon" type="image/png" href="/Jaconelli.jpg">
+<script src="https://jackjaconelli.com/Clock.js"></script>
+</head>
+<style>
+body {
+  font-style: italic;
+  font-size: 33px;
+  color: #FFFFFF;
+  width: 1300px;
+  text-align: center;
+  margin: 0 auto;
+  background-color: #000000;
+}
+@media (max-width: 1000px)
+{
+body
+{
+font-size: 55px;
+height: auto;
+}
+}
+@media screen and (min-width: 1001px){
+body {
+width: auto;
+height: auto;
+}
+}
+
+
+.bodythefuck
+{
+  max-width: 500px;
+}
+
+
+
+.TrustTegos {
+  position: relative;
+  font-size: 89px;
+}
+
+
+.TrustFamily
+{
+background-size: cover;
+background-position: center;
+background-size: 100% 100%;
+background-repeat: no-repeat;
+color: #FFF;
+font-size: 89px;
+text-shadow:
+    -1px -1px 0 #00f,  
+     1px -1px 0 #00f,
+    -1px  1px 0 #00f,
+     1px  1px 0 #00f,
+     0 0 6px rgba(0, 0, 255, 0.8);
+
+}
+
+
+
+
+
+
+
+
+nav {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.547); 
+  padding: 1px;
+  background-color: #00000092; 
+  border-radius: 1px;
+  border: solid 3px #FFFFFF;   
+}
+
+ .menu {
+  display: flex;
+  gap: 20px;
+  border-radius: 8px; 
+  font-size: 42px;
+  color: #ffffff;
+padding: 20px;
+font-weight: 600px;
+}
+
+.menu-item {
+  position: relative;
+  cursor: pointer;
+  color: #FFFFFF;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  border-radius: 10px;
+  z-index: 100;
+  color: #FFFFFF;
+}
+
+.menu-item:hover .dropdown {
+  display: block;
+}
+
+.dropdown-section {
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.dropdown-section h4 {
+  margin-top: 0;
+  color: white;
+}
+
+.dropdown-section a {
+  display: block;
+  color: rgb(30, 0, 255);
+  text-decoration: none;
+     text-shadow:
+    -1px -1px 0 #fff,  
+     1px -1px 0 #fff,
+    -1px  1px 0 #fff,
+     1px  1px 0 #fff,
+     0 0 6px rgba(255, 255, 255, 0.8);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.background-video {
+position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+
+.content-overlay {
+  position: relative;
+  z-index: 1;
+  color: rgba(0, 0, 0, 0);
+  padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+     .gallery {
+      display: flex;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .frame {
+      border: 4px solid #ccc;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      position: relative;
+    }
+
+    .frame:hover {
+      transform: scale(1.1);
+      z-index: 5;
+    }
+
+    .frame img {
+      width: 600px;
+      height: auto;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      visibility: hidden;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 10;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 10px;
+      box-shadow: 0 0 25px rgba(255,255,255,0.3);
+    }
+
+    .lightbox.active {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .lightbox::after {
+      content: "✕";
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      color: #fff;
+      font-size: 2rem;
+      cursor: pointer;
+    }
+
+
+
+
+
+
+
+
+
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  padding: 20px 0;
+  justify-content: flex-end;
+}
+
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #555;
+}
+
+
+
+
+
+
+
+.scrolling-banner {
+  color: #ff0000;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  border-radius: 12px;
+  padding: 10px 0;
+  box-shadow: 0 4px 10px rgba(165, 165, 165, 0.137);
+}
+
+.scrolling-text {
+  display: inline-block;
+  padding: 10px 0;
+  font-weight: bold;
+  font-size: 32px;
+  animation: scroll-back-forth 6s ease-in-out infinite alternate;
+  will-change: transform; 
+}
+
+.scrolling-banner:hover .scrolling-text {
+  animation-play-state: paused; 
+}
+
+@keyframes scroll-back-forth {
+  0% {
+    transform: translateX(0%);
+  }
+  50% {
+    transform: translateX(80%); 
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#countdown-banner {
+  background: #000;
+  color: #fff;
+  padding: 15px;
+  font-size: 20px;
+  text-align: center;
+  font-family: sans-serif;
+}
+#countdown {
+  color: #ff0000;
+  font-weight: bold;
+}
+
+
+.cta-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #ff0000, #cc0000);
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(255, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: linear-gradient(135deg, #cc0000, #990000);
+  box-shadow: 0 6px 20px rgba(255, 0, 0, 0.6);
+  transform: scale(1.05);
+}
+
+
+
+
+
+
+  
+    .form-container {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 30px;
+    }
+
+.iframeemail iframe {
+  width: 100%;
+  height: 700px;
+  border: none;
+  border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.About {
+  background: linear-gradient(to right, #0d1117, #1a2233);
+  color: #ffffff;
+  padding: 40px;
+  margin: 30px auto;
+  border-radius: 12px;
+  max-width: 700px;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.About h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1e90ff;
+  text-align: center;
+}
+
+.About p {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.About em {
+  color: #63a4ff;
+  font-style: italic;
+}
+
+.About strong {
+  color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.Contacts
+{
+  border: solid 3px #FFFFFF;
+  width: 33%;
+  margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+ 
+<body>
+
+
+<div class="TrustTegos">
+<video autoplay muted loop playsinline class="background-video"> 
+  <source src="/Starwars.mp4" type="video/mp4"> Your browser does not support the video tag. 
+</video>
+  <div class="content-overlay">
+
+  <nav>
+  <div class="menu">
+
+   <div class="menu-item"> Meet the family
+      <div class="dropdown">
+        <div class="dropdown-section">
+          <p> </p> 
+          <a href="https://jackjaconelli.com" target="_blank" rel="noopener noreferrer">JJ Therkild</a>
+                  <p> </p>
+          <a href="https://jaconelli.dk/webtrees/tree/familien/individual/I70/Antonio-Jaconelli" target="_blank" rel="noopener noreferrer">Antonio J</a>
+            <p> </p>
+          <a href="https://jaconelli.dk/family/tree/krathjage/individual/I2625/Christian-Therkild-Therkildsen" target="_blank" rel="noopener noreferrer">Therkild</a>
+            <p> </p>
+          <a href="https://jaconelli.dk/webtrees/tree/familien/" target="_blank" rel="noopener noreferrer">JJ & TT</a>
+                </div>
+      </div>
+    </div>
+
+<p> </p>
+<p> </p>
+
+    <div class="menu-item"> Shops
+      <div class="dropdown">
+        <div class="dropdown-section">
+          <p> </p>
+          <!--  <a href="https://trusttegos.com/websites" target="_blank" rel="noopener noreferrer">Websites</a>
+          <p> </p> -->
+   <!--  <a href="" target="_blank" rel="noopener noreferrer">Whiskey</a>
+       <p> </p>
+            <a href="" target="_blank" rel="noopener noreferrer">Jewelry</a> 
+                   <p> </p>
+            <a href="" target="_blank" rel="noopener noreferrer">Embedded systems</a> 
+          <p> </p>
+           <a href="" target="_blank" rel="noopener noreferrer">Hardware, Gaming & PC's</a> 
+           <p> </p> -->
+               <a href="https://trusttegos.com/NFT" target="_blank" rel="noopener noreferrer">NFT's</a> -->
+          <p> </p> 
+        
+        </div>
+        </div>
+      </div>
+
+<p> </p>
+<p> </p>
+
+    <div class="menu-item"> Guides
+  <div class="dropdown">
+    <div class="dropdown-section">
+   <!--    <p> </p>
+      <a href="" target="_blank" rel="noopener noreferrer">Embedded systems</a>
+      <p> </p>  -->
+      <p> </p>
+      <a href="https://trusttegos.com/HTML" target="_blank" rel="noopener noreferrer">Website & HTML</a>
+    </div>
+  </div>
+</div>
+
+<p> </p>
+
+<p> </p>
+<p> </p>
+
+ <div class="menu-item">
+  <a href="#Contacts">Contacts</a>
+</div>
+
+
+
+</nav> 
+  
+<p> </p>
+
+<img src="/Jaconelli.jpg" style="width:155px; height:155px; 
+border-radius:50%; object-fit:cover;
+position:absolute; right:9%;
+ filter: brightness(55%); 
+">  
+
+
+
+
+<br>
+
+
+
+
+
+
+
+
+<p style="
+  color: #FFFFFF;
+  font-weight: 600;
+  margin: 0 auto;
+  width: 100%;
+  font-size: 89px;
+  font-style: italic;
+  text-align: center;
+text-shadow:
+    -1px -1px 0 #f00,  
+     1px -1px 0 #f00,
+    -1px  1px 0 #f00,
+     1px  1px 0 #f00,
+     0 0 6px rgba(255, 0, 0, 0.8);
+
+">
+  Trust Tegos
+</p>
+
+
+
+
+
+
+ <div class="TrustFamily">
+<p> Think global</p>
+<p> Trade local </p>
+    <p> Trust Family...</p>
+</div>
+
+
+
+
+<hr style="width: 55%; background-color: #ff0000;">
+
+
+
+
+
+
+
+
+
+
+<!-- Metal Prices Widget -->
+<div id="metal-widget" style="
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #eee; background: #8b8b8a18; padding: 32px; border-radius: 16px; max-width: 860px; margin: 40px auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+">
+
+
+
+
+
+
+<div class="GetStartedNow" style="
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+">
+  <h1 style="
+    font-size: 48px; 
+    color: #fff; 
+    margin-bottom: 40px; 
+    text-shadow: 0 0 10px #f00, 0 0 20px #f00;">
+    🌍 World Clock
+  </h1>
+
+
+
+  <div class="Clock" style="
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px;
+  ">
+    <div class="city" style="background: #d80000; padding: 25px; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.5);">
+      <h2 style="color: #fff; margin-bottom: 15px;">Paris</h2>
+      <div id="paris" style="font-size: 36px; font-weight: bold; color: #fff; text-shadow: 0 0 6px red, 0 0 12px red;"></div>
+    </div>
+
+    <div class="city" style="background: rgba(255,255,255,0.08); padding: 25px; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.5);">
+      <h2 style="color: #fff; margin-bottom: 15px;">London</h2>
+      <div id="london" style="font-size: 36px; font-weight: bold; color: #fff; text-shadow: 0 0 6px red, 0 0 12px red;"></div>
+    </div>
+
+    <div class="city" style="background: rgba(255,255,255,0.08); padding: 25px; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.5);">
+      <h2 style="color: #fff; margin-bottom: 15px;">New York</h2>
+      <div id="newYork" style="font-size: 36px; font-weight: bold; color: #fff; text-shadow: 0 0 6px red, 0 0 12px red;"></div>
+    </div>
+
+    <div class="city" style="background: rgba(255,255,255,0.08); padding: 25px; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.5);">
+      <h2 style="color: #fff; margin-bottom: 15px;">Istanbul</h2>
+      <div id="istanbul" style="font-size: 36px; font-weight: bold; color: #fff; text-shadow: 0 0 6px red, 0 0 12px red;"></div>
+    </div>
+
+    <div class="city" style="background: rgba(255,255,255,0.08); padding: 25px; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.5);">
+      <h2 style="color: #fff; margin-bottom: 15px;">São Paulo</h2>
+      <div id="saoPaulo" style="font-size: 36px; font-weight: bold; color: #fff; text-shadow: 0 0 6px red, 0 0 12px red;"></div>
+    </div>
+
+    <div class="city" style="background: rgba(255,255,255,0.08); padding: 25px; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.5);">
+      <h2 style="color: #fff; margin-bottom: 15px;">Tokyo</h2>
+      <div id="tokyo" style="font-size: 36px; font-weight: bold; color: #fff; text-shadow: 0 0 6px red, 0 0 12px red;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+function updateTime() {
+    const now = new Date();
+
+    const parisTime = now.toLocaleString("en-US", { timeZone: "Europe/Paris", timeStyle: "medium", hour12: false });
+    document.getElementById("paris").innerText = parisTime;
+
+    const londonTime = now.toLocaleString("en-US", { timeZone: "Europe/London", timeStyle: "medium", hour12: false });
+    document.getElementById("london").innerText = londonTime;
+
+    const newYorkTime = now.toLocaleString("en-US", { timeZone: "America/New_York", timeStyle: "medium", hour12: false });
+    document.getElementById("newYork").innerText = newYorkTime;
+
+    const istanbulTime = now.toLocaleString("en-US", { timeZone: "Europe/Istanbul", timeStyle: "medium", hour12: false });
+    document.getElementById("istanbul").innerText = istanbulTime;
+
+    const saoPauloTime = now.toLocaleString("en-US", { timeZone: "America/Sao_Paulo", timeStyle: "medium", hour12: false });
+    document.getElementById("saoPaulo").innerText = saoPauloTime;
+
+    const tokyoTime = now.toLocaleString("en-US", { timeZone: "Asia/Tokyo", timeStyle: "medium", hour12: false });
+    document.getElementById("tokyo").innerText = tokyoTime;
+}
+
+setInterval(updateTime, 1000);
+updateTime();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2 style="text-align:center; margin:0 0 13px; font-size: 32px;">
+ <p> 🪙 Metal Prices (USD / troy oz) </p> 
+  <p>  (6hours Update) </p>
+</h2>
+
+<div id="metal-grid" style="
+  display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:16px;
+">
+  <div style="display:flex; gap:20px; flex-wrap:wrap; justify-content:center;">
+
+    <!-- Silver -->
+    <div class="card" style="background:#b6b6b650; border-radius:28px; text-align:center; width:200px; padding:16px;">
+      <div style="opacity:.8; font-weight:600; font-size:24px;">(SLV/OZ)</div>
+      <div id="silver" style="font-size:32px; font-weight:800; margin-top:12px; text-shadow:0 0 16px rgba(255,0,0,.4);">—</div>
+    </div>
+
+    <!-- Gold -->
+    <div class="card" style="background:#b6b6b650; border-radius:28px; text-align:center; width:200px; padding:16px;">
+      <div style="opacity:.8; font-weight:600; font-size:24px;">(GLD/OZ)</div>
+      <div id="gold" style="font-size:32px; font-weight:800; margin-top:12px; text-shadow:0 0 16px rgba(255,0,0,.4);">—</div>
+    </div>
+
+    <!-- Platinum -->
+    <div class="card" style="background:#b6b6b650; border-radius:28px; text-align:center; width:200px; padding:16px;">
+      <div style="opacity:.8; font-weight:600; font-size:24px;">(PLTM/OZ)</div>
+      <div id="platinum" style="font-size:32px; font-weight:800; margin-top:12px; text-shadow:0 0 16px rgba(255,0,0,.4);">—</div>
+    </div>
+
+
+  </div>
+</div>
+
+</div>
+
+<script>
+
+const API_BASE = "/api/metal-prices";
+
+  async function loadMetalPrices() {
+    try {
+      const res = await fetch(API_BASE, { cache: "no-store" });
+      const json = await res.json();
+      if (!json.ok) throw new Error(json.error || "API error");
+
+      const d = json.data.USD;
+      const fmt = v => Number(v).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+      document.getElementById("silver").textContent    = "$ " + fmt(d.silver);
+      document.getElementById("gold").textContent      = "$ " + fmt(d.gold);
+      document.getElementById("platinum").textContent  = "$ " + fmt(d.platinum);
+      document.getElementById("palladium").textContent = "$ " + fmt(d.palladium);
+
+      const when = new Date(json.last_updated_utc);
+      document.getElementById("meta").textContent = "Last update (UTC): " + when.toLocaleString();
+    } catch (e) {
+      document.getElementById("meta").textContent = "Failed to load prices: " + e.message;
+    }
+  }
+
+  // Load on page view; refresh every 15 minutes (served from cache unless 6h passed)
+  loadMetalPrices();
+  setInterval(loadMetalPrices, 15 * 60 * 1000);
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr>
+
+
+
+
+
+
+
+
+
+<div class="About">
+  <p style="text-align:left; font-size:24px; font-weight:bold; margin:0;">About:</p>
+  <h2>Trust Tegos</h2>
+   <h2>A father's company</h2>
+
+  <p><strong>“Tegos Prima”</strong> is our dialect of Celtic for “Household Primary” — or more simply, <em>Family First</em>.</p>
+
+  <p>With roots tracing back to Italy San Biagio, our family - the Jaconelli's a mothers family — migrated north in the late 1800s, eventually settling in countries like Scotland, France, England, America, and Scandinavia.</p>
+
+  <p>
+    <em>“Ar Teaghlach An Toiseach agus Gu Bràth”</em></p>
+
+  <p><strong>Tegos prima</strong>.</p>
+
+  <p>Inspired by that legacy, I created <strong>Trust Tegos</strong> — a name that embodies exactly what we we do:
+     </p>
+    <em> <p>Trust Family</p> </em>
+  <p>We are proud sons of the <strong>Therkild</strong> lineage, and our CEO represents the <strong>fifth generation of Therkild</strong>, continuing a tradition of dedication, integrity, and excellence.</p>
+ <p><strong>Sons of Therkild </strong>.</p>
+ <em>  <p> TT </p> </em>
+  <p>At Trust Tegos, we professionally deliver digital solutions with the same dedication we give to our family.  
+  Our services include <strong>custom website development</strong>, <strong>NFT creation and management</strong>, <strong>comprehensive HTML courses</strong>, and <strong>reliable web hosting services</strong>.  
+  By combining expertise with a commitment to quality, we ensure our clients receive professional, dependable, and innovative digital products.</p>
+  
+   <p><strong>Trust Tegos</strong>.</p>
+ <h2> <p>
+    <strong>Family Forever</strong> 
+  </p> </h2>
+  <em>  <p> JJ </p> </em>
+
+</div>
+
+
+
+
+<div class="circles" style="display: flex; justify-content: center; margin-top: 40px;">
+  <svg width="600" height="600">
+    <!-- Orange circle -->
+    <circle cx="200" cy="300" r="120" stroke="orange" stroke-width="5" fill="none" />
+    <!-- Blue circle -->
+    <circle cx="400" cy="300" r="120" stroke="blue" stroke-width="5" fill="none" />
+    <!-- Red circle -->
+    <circle cx="300" cy="180" r="120" stroke="red" stroke-width="5" fill="none" />
+  </svg>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="TrustTegos" style="width: 76%; margin: 0 auto; border: solid 1px #C0C0C0;">
+<video autoplay muted loop playsinline class="background-video"> 
+  <source src="/GoodAnimation.mp4" type="video/mp4"> Your browser does not support the video tag. 
+</video>
+<style>
+  .banner {
+    position: relative;
+    width: 100%;
+    height: 155px;
+    background: #080808ea;
+    color: rgba(255, 255, 255, 0.829);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border: solid 1px rgba(14, 0, 0, 0.671);
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 800px;
+    margin: 40px auto;
+  }
+
+  .banner-text {
+    position: absolute;
+    white-space: nowrap;
+    font-size: 24px;
+    animation: move-text 10s linear infinite alternate;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    
+  }
+
+  .banner:hover .banner-text {
+    animation-play-state: paused;
+  }
+
+  @keyframes move-text {
+    0% {
+      left: 100%;
+    }
+    100% {
+      left: -100%;
+    }
+  }
+
+  .banner-image {
+    width: 89px;   
+    height: auto;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 50%;
+  }
+
+  .banner-image:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  }
+</style>
+
+<div class="banner">
+   <p style="text-align: center; margin: 0 auto;">Nfts's:</p>
+  <div class="banner-text">
+    <img src="/Infinity.jpg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+           <img src="/TegosPrima.jpg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+           <img src="/PhoenixShield.jpeg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+                <img src="/PugLife.jpg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+                <img src="/PugForLife.png" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+                <img src="/TrustTegosElephant.jpeg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+                <img src="/MillEye.jpg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+                <img src="/elephant_logo_size.jpeg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+                     <img src="/SnowWhite.jpg" class="banner-image"
+         onclick="window.open('https://trusttegos.com/NFT', '_blank')" 
+         >
+  </div>
+</div>
+
+ 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
+<br> 
+<p style="font-size:28px; font-weight:bold; color:#ff9800; margin:0; text-align:center;">
+  Design. Build. Launch.
+</p>
+<p style="font-size:32px; font-weight:bold; color:#ffffff; margin:5px 0 20px 0; text-align:center; 
+text-transform:uppercase; letter-spacing:2px; 
+background:linear-gradient(90deg, #ff9800, #ff5722); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">
+  web-development:
+</p>
+
+<br>
+<br> 
+
+
+
+
+<div class="DivWall" style="background-image: 
+    linear-gradient(#00000066, rgba(0, 0, 0, 0.4)), 
+    url('/PhoenixShield.jpeg');
+background-size: cover;
+background-position: center;
+background-size: 100% 100%;
+background-repeat: no-repeat;">
+<br>
+<br> 
+<br>
+<br> 
+<br>
+<br> 
+<div class="WhyTrustTegos" style="
+   background-color: rgba(0, 0, 0, 0.4); padding: 20px; border-radius: 10px;
+box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); 
+  color: white;
+  font-family: 'Georgia', serif;
+  padding: 30px 25px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  text-shadow:  
+    -1px -1px 0 rgb(0, 17, 255),  
+     1px -1px 0 rgb(0, 17, 255),
+    -1px  1px 0 rgb(0, 17, 255),
+     1px  1px 0 rgb(0, 17, 255),
+     0 0 6px rgba(255, 0, 0, 0.8);
+     font-weight: bold;
+">
+  <p style="font-size: 1.8rem; font-weight: bold; margin-bottom: 15px;">
+  Trust Portal,
+  </p>
+<p> Pro web-hosting </p>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/BsBzEGoc_Iw" frameborder="0" allowfullscreen style="border: 2px solid #000; border-radius: 10px;"></iframe>
+
+</div>
+</div>
+
+    <div class="gallery" style="
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+        flex-wrap: wrap;
+    ">
+      <div class="frame" onclick="openLightbox('TrustTegosLOgin.png')" style="
+          cursor: pointer;
+          border-radius: 14px;
+          overflow: hidden;
+          transition: transform 0.2s ease;
+          box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+      " onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+        <img src="TrustTegosLOgin.png" alt="Login screen" style="width: 220px; height: auto; display: block;">
+      </div>
+
+      <div class="frame" onclick="openLightbox('TrustTegosLoggedIn.png')" style="
+          cursor: pointer;
+          border-radius: 14px;
+          overflow: hidden;
+          transition: transform 0.2s ease;
+          box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+      " onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+        <img src="TrustTegosLoggedIn.png" alt="Logged in screen" style="width: 220px; height: auto; display: block;">
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Enlarged view">
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      lightboxImg.src = src;
+      lightbox.classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+  </script>
+</div>
+<p>
+    <div class="product">
+  <h2> Hosting portal : </h2> 
+  <p> 88.8DKK/month</p>
+  <button onclick="addToCart('NFT-Design', 88.8)">Add to basket</button>
+</p>
+
+
+<hr style="width: 55%;">
+
+
+
+
+
+  <div style="color: white; text-align: center; font-family: Arial, sans-serif; padding: 20px; max-width: 900px; margin: 0 auto;">
+
+  <h2 style="font-size: 2em; margin-bottom: 20px;">🛡️ Why Trust Tegos?</h2>
+
+
+
+
+<div class="About">
+
+
+  <p style="font-size: 1.1em; line-height: 1.6;">
+    <strong>Build, code & control your website directly from your browser using Microsoft Studio Code
+!</strong><br>
+    No complicated setup — everything runs seamlessly online, with full power and freedom in your hands.
+  </p>
+
+  <ul style="list-style: none; padding: 0; text-align: left; max-width: 600px; margin: 30px auto 0 auto; font-size: 1.05em; line-height: 1.8;">
+    <li>✅ <strong>Code in any language</strong>: <br> 
+      HTML, JS, PHP, <br>
+       all libaries included.</li>
+       <br>
+
+    <li>🔄 <strong>Progressive</strong>: <br>
+      Continuously evolving designs, analytics.</li>
+      <br>
+
+    <li>💬 <strong>Live-support</strong>: <br>
+       You're never walk alone. We’re here with you at every step.</li>
+       <br>
+
+    <li>🛡️ <strong>Security</strong>: <br>
+      Firewalls & security included</li>
+      <br>
+
+    <li>🧑‍💻 <strong>Support</strong>: Real help from real people, when you need it.</li>
+    <br>
+
+    <li>📊 <strong>Analytics</strong>: Learn how your site performs</li>
+    <br>
+
+    <li>🎓 <strong>Education:</strong>
+       Learn to code & write HTML. 
+<li>
+</div>
+</div>
+<hr>
+<br>
+
+
+
+
+
+
+
+
+
+
+<div class="PresentSites" style="max-width: 777px; margin: 0 auto; text-align: center;">
+
+
+
+
+<p style="color: #FFFFFF; 
+          font-size: 55px; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(0,200,255,0.6); 
+          margin-bottom: 20px;">
+  Websites::
+</p>
+
+
+
+
+
+
+
+
+<p style="color: #FFFFFF; 
+          font-size: 55px; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(0,200,255,0.6); 
+          margin-bottom: 20px;">
+  Subscriptions:
+</p>
+<br>
+<a href="learnhtml.png" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="learnhtml.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+
+<style>
+  a img:hover {
+    transform: scale(1.2);
+  }
+</style>
+<br>
+<p style="color: #ff4d4d; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255,0,0,0.8), 0 0 12px rgba(255,0,0,0.6); 
+          display: inline-block;
+          font-size: 55px; ">
+  HTML Video Guides
+</p>
+
+
+
+
+<style> 
+  
+    .product {
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .product h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      font-size: 20px;
+      margin: 10px 0 20px;
+    }
+
+    .product button {
+      padding: 14px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #444;
+      color: #fff;
+      font-weight: bold;
+      font-size: 18px;
+      transition: background 0.2s;
+    }
+
+    .product button:hover {
+      background: #000;
+    }
+
+    .basket {
+      margin-top: 20px;
+      background: #222;
+      padding: 15px;
+      border-radius: 8px;
+      color: #fff;
+    }
+</style>
+
+
+<div class="product">
+  <h2>Access: (login)</h2>
+  <p>55.5 DKK / Month</p>
+  <button onclick="addToCart('HTML Learning Access', 55.5)">Add to Basket</button>
+
+  
+  <div class="product">
+  <h2>Analytics </h2>
+  <p>55.5 DKK / Month</p>
+  <button onclick="addToCart('Analytics', 55.5)">Add to Basket</button>
+
+<div class="product">
+  <h2>Hosting Service</h2>
+  <p>88.8 DKK / Month</p>
+  <button onclick="addToCart('Hosting Service', 88.8)">Add to Basket</button>
+
+
+ <p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/HTML" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+
+
+
+
+
+
+
+
+
+<br>
+<hr> 
+<br>
+
+<p style="color: #FFFFFF; 
+          font-size: 55px; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(0,200,255,0.6); 
+          margin-bottom: 20px;">
+  Sites:
+</p>
+
+<br> 
+
+<div class="DesignDeals">
+<p style="color: #00c800; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ NFT site:
+</p>
+<a href="NFT.png" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="NFT.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+<div class="product">
+  <h2> Design:</h2> 
+  <p> 333DKK </p>
+  <button onclick="addToCart('NFT-Design', 333.0)">Add to basket</button>
+  <h2> Hosting: </h2> 
+   <p> 88.8DKK/month </p>
+  <button onclick="addToCart('Hosting Service', 88.8)">Add to basket</button>
+<h2> Images </h2>
+<p> 9 images - 333DKK </p> 
+<button onclick="addToCart('NFT Images 9x', 333.0)">Add to basket</button>
+</div>
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/NFT" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+
+
+
+  <br>
+<hr>
+<br> 
+
+<p style="color: #2700eb; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ Guild site:
+</p>
+<a href="https://trusttegos.com/GuildSiteTemplate" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="P4L.jpg" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+<h2> Design: </h2>
+<p> 333DKK </p> 
+<button onclick="addToCart('Guild Design', 333.0)">Add to basket</button>
+</p>
+<h2> Hosting </h2>
+  <p> 88.8DKK/month </p>
+<button onclick="addToCart('Hosting, 88.8)">Add to basket</button>
+<br>
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/GuildSiteTemplate" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+
+
+  <br>
+<hr>
+<br> 
+
+
+
+
+<p style="color: #eb0000; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ Personal site:
+</p>
+<a href="https://trusttegos.com/PersonalSiteTemplate" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="PersonalSiteTemplate.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+<h2> Design - 333DKK </h2>
+ <button onclick="addToCart('Hosting', 333.0)">Add to basket</button>
+  <h2> Hosting: </h2>
+  <button onclick="addToCart('Hosting', 88.8)">Add to basket</button>
+<br> 
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/PersonalSiteTemplate" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+
+  <br>
+<hr>
+<br> 
+
+
+
+
+<!-- Radio -->
+
+<p style="color: #ffa600f1; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ Radio: 
+</p>
+<a href="https://pugforlife.com/Radio" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="Radio.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+<h2> Design - 333DKK </h2>
+ <button onclick="addToCart('Hosting', 333.0)">Add to basket</button>
+  <h2> Hosting: </h2>
+  <button onclick="addToCart('Hosting', 88.8)">Add to basket</button>
+<p> (Copyrights excluded in price) </p>
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/PersonalSiteTemplate" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+
+
+
+  <br>
+  <hr> 
+  <!-- Family Tree -->
+
+<p style="color: #00d8eb; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ Family Tree Site:
+</p>
+<a href="https://trusttegos.com/FamilyTree" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="/FamilyTree.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+<h2> Design - 333DKK </h2>
+ <button onclick="addToCart('Hosting', 333.0)">Add to basket</button>
+  <h2> Hosting: </h2>
+  <button onclick="addToCart('Hosting', 88.8)">Add to basket</button>
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/FamilyTree 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+<hr>
+<br>  
+  
+
+
+<!-- Company -->
+
+<p style="color: #b800eb; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ Company Site:
+</p>
+<a href="https://trusttegos.com/CompanyBasic" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+   <img src="/CompanyBasic.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+              <h2> Design - 333DKK </h2>
+ <button onclick="addToCart('Hosting', 333.0)">Add to basket</button>
+  <h2> Hosting: </h2>
+  <button onclick="addToCart('Hosting', 88.8)">Add to basket</button>
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/CompanyBasic"
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+<hr>
+  
+<p style="color: #3beb00; 
+          background-color: black; 
+          font-weight: bold; 
+          font-family: 'Segoe UI', Tahoma, sans-serif; 
+          text-align: center; 
+          letter-spacing: 2px; 
+          text-shadow: 0 0 6px rgba(255, 255, 255, 0.577)), 0 0 12pxrgba(255, 255, 255, 0))); 
+          margin-bottom: 20px; 
+          display: inline-block; 
+          padding: 6px 14px; 
+          border-radius: 8px;
+          font-size: 55px;">
+ Webshop: 
+</p>
+<a href="https://trusttegos.com/BasicWebShop" target="_blank" 
+   style="background-color: black; display: flex; justify-content: center; align-items: center; 
+   margin: 0; text-decoration: none;">
+  <img src="/BasicWebShop.png" 
+       style="width: 333px; 
+              border-radius: 20px; 
+              box-shadow: 0 0 25px rgba(255,255,255,0.7); 
+              border: 2px solid white; 
+              transition: transform 0.3s ease;">
+</a>
+<h2> Design - 555DKK </h2>
+ <button onclick="addToCart('Hosting', 555.0)">Add to basket</button>
+  <h2> Hosting: </h2>
+  <button onclick="addToCart('Hosting', 88.8)">Add to basket</button>
+<p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://trusttegos.com/BasicWebShop" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+<hr>
+
+</div>  <!-- Present END -->
+
+</div>
+
+<!-- NFT Showcase Section -->
+<div class="LastNFT" 
+     style="max-width: 669px; margin: 50px auto; padding: 20px; border: 2px solid #ccc; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.2); background: #f9f9f9; text-align: center;">
+
+  <h2 style="font-size: 33px; margin-bottom: 20px; color: #333;">NFT</h2>
+
+  <!-- Slideshow Container -->
+  <div class="slideshow" style="position: relative; max-width: 669px; margin: auto; border: 2px solid #333; border-radius: 12px; overflow: hidden;">
+    <img class="slide" src="/BluePythons.jpeg" 
+         style="width: 100%; display: block;">
+    <img class="slide" src="/BluePythonsInfinity.jpeg" 
+         style="width: 100%; display: none;">
+    <img class="slide" src="/MillEye.jpg" 
+         style="width: 100%; display: none;">
+             <img class="slide" src="/Infinity.jpg" 
+         style="width: 100%; display: none;">
+             <img class="slide" src="/MillEyeWinter.jpeg" 
+         style="width: 100%; display: none;">
+             <img class="slide" src="/P4L.jpeg" 
+         style="width: 100%; display: none;">
+             <img class="slide" src="/PugForLife.png" 
+         style="width: 100%; display: none;">
+  </div>
+
+  <!-- Buttons -->
+  <div style="margin-top: 20px;">
+   <a href="https://opensea.io/collection/pug-for-life-c2" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+  </div>
+</div>
+
+<script>
+// Slideshow functionality
+let slideIndex = 0;
+const slides = document.getElementsByClassName("slide");
+
+function showSlides() {
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) { slideIndex = 1; }
+  slides[slideIndex-1].style.display = "block";
+  setTimeout(showSlides, 4000); // Change slide every 4 seconds
+}
+
+showSlides();
+
+// Open OpenSea in a new tab
+function openOpenSea() {
+  window.open("https://opensea.io/collection/pug-for-life-c2", "_blank");
+}
+</script>
+
+
+</div>
+</div>
+</div>
+<hr>
+
+<br>
+<br>
+
+
+
+<div class="TrustTegos" style="position: relative; width: 100%; height: 100vh; overflow: hidden;">
+  <iframe 
+    src="https://www.youtube.com/embed/WFzcWCc020g?autoplay=1&mute=1&controls=0&loop=1&playlist=WFzcWCc020g&modestbranding=1&showinfo=0" 
+    frameborder="0" 
+    allow="autoplay; fullscreen" 
+    style="position: absolute; top: 50%; left: 50%; width: 100vw; height: 100vh; 
+           transform: translate(-50%, -50%); pointer-events: none; z-index: -1;
+                  ">
+  </iframe>
+</div>
+
+
+
+
+
+
+
+<br>
+<br>
+
+
+
+
+
+<div class="BodyTheFuck1" 
+     style="
+       background-color: rgb(186, 184, 198);
+       border: 5px solid rgba(0,0,0,0.15);
+       border-radius: 12px;
+       box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+       margin: 0 auto;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       font-size: 55px;
+       max-width: 69%;
+     ">
+
+
+
+<br>
+
+
+<div class="TheAlliance"> 
+<h2> <p style="font-size: 69px;">  The Alliance: <p>  </h2>
+<p>
+  <span style="color:#008000; font-weight:bold;">Guild:</span>
+  <br>
+  <span style="color:blue; font-weight:bold;"> Pug</span>
+  <span style="color:red; font-weight:bold;"> For Life;</span>
+</p>
+
+<p style="font-weight:bold; text-align:center; margin:15px 0;">
+  <span style="color:#00ff48;">Profession:</span> 
+  <br>
+  <p> </p>
+  <span style="background:linear-gradient(90deg, #0073e6, #ff3333); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">
+    SixthGen Gaming: 
+    <br>
+    Playing & Production;
+    
+  </span>
+</p>
+<br>
+<h2><p style="font-size: 69px;">  Meet Blue Eye <p> </h2>
+<br>
+ <iframe width="100%" height="315"
+    src="https://www.youtube.com/embed/A6RUNO8n5E0"
+    title="YouTube video player"
+    frameborder="0"
+    style="
+      display: block;
+      max-width: 650px;
+      width: 100%;
+      height: 360px;
+      margin: 20px auto;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      border: solid 12px #FFFFFF;
+    "
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+</iframe>
+
+<br>
+<p style="font-size: 55px;"> P4L, A real life guild... </p>
+<br>
+<a href="https://discord.com/oauth2/authorize?client_id=1130996289937621113" 
+   target="_blank" 
+   rel="noopener noreferrer"
+   style="display:inline-flex; align-items:center; gap:8px; padding:10px 18px; font-size:33px; font-weight:bold; background:#5865F2; color:#fff; border-radius:8px; text-decoration:none; box-shadow:0 4px 12px rgba(0,0,0,0.3); transition:all 0.2s ease;">
+  <svg width="20" height="20" viewBox="0 0 71 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M60.104 0H10.896C4.886 0 0 4.886 0 10.896V44.104C0 50.114 4.886 55 10.896 55H60.104C66.114 55 71 50.114 71 44.104V10.896C71 4.886 66.114 0 60.104 0ZM55.193 39.512C55.193 39.512 51.505 34.297 50.225 32.852C54.946 31.127 58.243 27.254 58.243 27.254C57.163 27.754 53.904 28.812 50.603 29.927C49.32 28.676 48.222 27.558 47.687 27.035C42.516 27.735 37.308 27.735 32.107 27.035C31.55 27.558 30.457 28.676 29.178 29.927C25.876 28.812 22.617 27.754 21.537 27.254C21.537 27.254 24.825 31.127 29.546 32.852C28.273 34.297 24.592 39.512 24.592 39.512C14.688 36.888 10.326 30.184 10.326 30.184C10.326 19.01 20.372 10.296 20.372 10.296C20.372 10.296 31.352 11.515 35.502 18.257C36.43 19.912 37.188 21.651 37.743 23.444C38.342 21.641 39.09 19.912 40.03 18.257C44.18 11.515 55.193 10.296 55.193 10.296C55.193 10.296 65.239 19.01 65.239 30.184C65.239 30.184 60.877 36.888 50.973 39.512H55.193Z" fill="white"/>
+  </svg>
+  Invite to server!
+</a>
+
+<br>
+<br>
+
+<a href="/cdn-cgi/l/email-protection#9feffeedebf1faedecfef3faecdff0eaebf3f0f0f4b1fbf4" style="display:inline-flex; align-items:center; gap:6px; padding:6px 10px; font-size:33px; font-weight:bold; background:#0073e6; color:#fff; border-radius:6px; text-decoration:none; box-shadow:0 2px 4px rgba(0,0,0,0.2);">
+  ✉ Request a bot:
+</a>
+
+<br>
+<br>
+
+  <a href="https://pugforlife.com 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+</div>
+<hr style="
+  border: none;
+  height: 3px;
+  background: linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,0.4), rgba(0,0,0,0));
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 2px;
+">
+<style>
+
+  hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(to right, rgba(0,0,0,0), rgba(255, 0, 0, 0.93), rgba(0,0,0,0));
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 2px;
+}
+
+</style>
+<br>
+<br>
+
+
+</div> 
+
+
+
+<br>
+
+
+<div class="BodyTheFuck2" 
+     style="
+       border: 9px solid rgba(0,0,0,0.15);
+       box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+       margin: 20px auto;
+       width: 100%;
+       max-width: 69%; 
+       padding: 30px;
+       box-sizing: border-box;
+     ">
+
+<div class="BluePythons"> 
+<p style="font-size: 55px; font-family: Arial, sans-serif;">
+  <span style="color: green; font-weight: bold;">Guild:</span>
+  <br>
+  <span style="color: royalblue; font-weight: bold; letter-spacing: 1px; font-style: italic; font-size: 55px;">
+    Blue Pythons
+  </span>
+</p>
+<br>
+<img src="BluePythonsInfinity.jpeg" 
+     style="
+       display: block;
+       max-width: 100%;
+       height: auto;
+       margin: 20px auto;
+       border-radius: 12px;
+       box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+       border: 3px solid rgba(255,255,255,0.8);
+     ">
+
+
+
+
+
+<p style="font-size: 55px; font-style: italic; font-weight: bold; color: #2e7d32; margin-bottom: 8px;">
+  Profession:
+</p>
+<p style="font-size: 33px; color: #FFFFFF; margin-bottom: 15px;">
+  Call & Field Marketing, 
+  <br>
+  Data Analytics & Collection
+</p>
+ <a href="https://bluepythons.com 
+     target="_blank" 
+     rel="noopener noreferrer"
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    See More →
+  </a>
+<br>
+</div>
+</div> 
+
+
+<hr> 
+
+</div> 
+
+
+
+<div class="BuyNow">
+<div id="countdown-banner">
+  <strong>Buy a site for 50% discount!</strong><br>
+  Discount ends in: <span id="countdown">Loading...</span>
+</div>
+
+<a href="" class="cta-button" target="_blank">Claim 50% Discount</a>
+
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  const END_TIME = new Date('2025-09-31T00:00:00Z').getTime(); 
+
+  const interval = setInterval(() => {
+    const now = Date.now();
+    const diff = END_TIME - now;
+
+    if (diff <= 0) {
+      document.getElementById('countdown').textContent = "Expired!";
+      clearInterval(interval);
+      return;
+    }
+
+    const hours = String(Math.floor(diff / (1000 * 60 * 60))).padStart(2, '0');
+    const minutes = String(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+    const seconds = String(Math.floor((diff % (1000 * 60)) / 1000)).padStart(2, '0');
+
+    document.getElementById('countdown').textContent = `${hours}:${minutes}:${seconds}`;
+  }, 1000);
+</script>
+
+<br>
+
+<div class="BodyTheFuck2" 
+     style="
+       background-color: rgba(209, 209, 209, 0.24);
+       max-width: 69%;
+       border: 9px solid rgba(0,0,0,0.15);
+       border-radius: 12px;
+       box-shadow: 0 8px 30px rgba(184, 184, 184, 0.2);
+       margin: 0 auto;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+     ">
+
+<div class="MeetTheGM" style="text-align:center; font-family:Segoe UI, sans-serif; margin:30px auto;
+ padding:20px; max-width:400px; border-radius:12px; box-shadow:0 4px 12px rgba(63, 46, 46, 0.453);">
+  <h2 style="margin:0; font-size:55px; color:#222;">Meet the GM</h2>
+  <h3 style="margin:8px 0 15px; font-size:33px; color:#ff0000;">Jack Jaconelli Therkild</h3>
+  <p> Sixth Gen Italian </p> 
+    <p>  Son of Therkild </p>
+    <p> Gambino </p>
+    <p> CodFather </p>
+  
+  <img src="JackJaconelli.jpg" 
+       style="display:block; margin:10px auto 20px; width:150px; height:150px; border-radius:50%; box-shadow:0 4px 8px rgba(0,0,0,0.3);">
+  
+  <p style="margin:10px 0; font-size:18px; color:#333;">
+  <a href="https://jackjaconelli.com" 
+     target="_blank" 
+     style="color:#0066cc; text-decoration:none; font-weight:bold;">
+    Visit me →
+  </a>
+  </p> 
+
+</div>
+
+<br>
+
+
+<div class="social-icons"
+ style="position:absolute; top:50%; left:0; transform:translateY(-50%); 
+ display:flex; flex-direction:column; gap:22px; padding:8px; background:transparent; z-index:1000;">
+<br>
+<br>
+<br>
+<br>
+<br>
+  <a href="https://www.linkedin.com/company/trusttegos/" aria-label="LinkedIn" style="color:#0e76a8; font-size:24px; text-decoration:none;"><i class="fab fa-linkedin-in"></i></a>
+  <a href="https://www.youtube.com/@trusttegos" aria-label="YouTube" style="color:#FF0000; font-size:24px; text-decoration:none;"><i class="fab fa-youtube"></i></a>
+  <a href="https://wa.me/+4591844006" aria-label="WhatsApp" style="color:#25D366; font-size:24px; text-decoration:none;"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://t.me/+4591844006" aria-label="Telegram" style="color:#0088cc; font-size:24px; text-decoration:none;"><i class="fab fa-telegram-plane"></i></a>
+  <a href="https://www.snapchat.com/add/trusttegos" aria-label="Snapchat" style="color:#FFFC00; font-size:24px; text-decoration:none;"><i class="fab fa-snapchat-ghost"></i></a>
+
+</div>
+
+
+
+
+
+<div id="Contacts" class="Contacts"></div>
+<h2 style="
+  font-size: 2rem;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+">
+  📬 Contact Us
+</h2>
+
+<div class="iframeemail">
+  <iframe 
+    src="https://docs.google.com/forms/d/e/1FAIpQLSfE8pa2x_Pw2Kccw5gAl9O7ErmQiubWcKZz_TiF1co9kbqRFw/viewform?embedded=true" 
+    allowfullscreen>
+    Indlæser…
+  </iframe>
+</div>
+
+<br>
+
+   <a href="tel:+4591844006"
+     class="common-button phone-button social-media-button"
+     style="background-color: #4CAF50; padding: 10px 20px; color: white; text-decoration: none;
+            border-radius: 5px; width: 80%; text-align: center;">
+    <i class="fas fa-phone-alt call-logo"></i> Call
+  </a>
+<p> </p>
+   <a href="https://t.me/+4591844006" target="_blank" rel="noopener noreferrer"
+     class="common-button telegram-button social-media-button"
+     style="background-color: #0088cc; padding: 10px 20px; color: white; text-decoration: none;
+            border-radius: 5px; width: 80%; text-align: center;">
+    <i class="fab fa-telegram telegram-logo"></i> Telegram
+  </a>
+
+<div class="social-icons" 
+     style="display: flex; 
+            flex-direction: row; 
+            justify-content: center; 
+            align-items: center; 
+            gap: 22px; 
+            padding: 8px; 
+            background: transparent;">
+
+  <a href="https://www.linkedin.com/company/trusttegos/" aria-label="LinkedIn" 
+     style="color:#0e76a8; font-size:24px; text-decoration:none;">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+
+  <a href="https://www.youtube.com/@trusttegos" aria-label="YouTube" 
+     style="color:#FF0000; font-size:24px; text-decoration:none;">
+    <i class="fab fa-youtube"></i>
+  </a>
+
+  <a href="https://wa.me/+4591844006" aria-label="WhatsApp" 
+     style="color:#25D366; font-size:24px; text-decoration:none;">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <a href="https://t.me/+4591844006" aria-label="Telegram" 
+     style="color:#0088cc; font-size:24px; text-decoration:none;">
+    <i class="fab fa-telegram-plane"></i>
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=61578740870759" aria-label="Facebook" 
+     style="color:#3b5998; font-size:24px; text-decoration:none;">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+</div>
+<hr>
+
+<div class="CopyRight">
+ <p> CopyRight: Jack Jaconelli Terkild - TrustTegos </p>
+ <p> Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f993989a92b993989a96979c959590d79d92">[email&#160;protected]</a> </p>
+</div>
+
+
+
+
+<!-- Floating Checkout Button (main site) -->
+<div class="footer" style="position: fixed; bottom: 20px; left: 20px; z-index: 1000;">
+  <button id="checkoutBtn"
+          style="display: flex; align-items: center; gap: 10px;
+                 padding: 12px 20px; font-size: 20px;
+                 background: royalblue; color: white; border: none;
+                 border-radius: 8px; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+    🛒 Check Out
+  </button>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  // Example cart/total (replace with your real logic)
+  let cart = [];         // array of items
+  let total = 0.00;      // numeric total (number)
+
+  // Example add function you might already have
+  function addToCart(name, price) {
+    cart.push({ name, price });
+    total = cart.reduce((s, it) => s + Number(it.price), 0);
+    // keep localStorage in sync while user shops
+    localStorage.setItem('cart', JSON.stringify(cart));
+    localStorage.setItem('total', total.toFixed(2));
+  }
+
+  document.getElementById('checkoutBtn').addEventListener('click', function () {
+    if (Number(total) <= 0) {
+      alert('Your cart is empty.');
+      return;
+    }
+
+    // Save total and cart to localStorage for the checkout page to read
+    localStorage.setItem('total', Number(total).toFixed(2));
+    localStorage.setItem('cart', JSON.stringify(cart || []));
+
+    // ✅ Open Checkout in a new tab
+    window.open('https://trusttegos.com/Checkout', '_blank');
+  });
+</script>
+
+
+
+<!-- Contact Buttons Container -->
+<div class="contact-buttons" style="
+  position: fixed;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 10000;
+">
+  <!-- MAIL -->
+  <a href="/cdn-cgi/l/email-protection#cea4afada58ea4afada1a0aba2a2a7e0aaa5" class="mail" title="Send Email" style="
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    text-decoration: none;
+    font-size: 28px;
+    background-color: #ff4800;
+    color: #333;
+    border: 2px solid rgba(17, 0, 168, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  " onmouseover="this.style.transform='scale(1.15)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.5)';" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 6px rgba(0,0,0,0.3)';">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="width:24px; height:24px; fill:white; pointer-events:none;">
+      <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+    </svg>
+  </a>
+
+  <!-- SMS -->
+  <a href="sms:+4591844006" class="sms" title="Send SMS" style="
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    text-decoration: none;
+    font-size: 28px;
+    background-color: #0096ff;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  "
+  onmouseover="this.style.transform='scale(1.15)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.5)';" 
+  onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 6px rgba(0,0,0,0.3)';">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="width:24px; height:24px; fill:white; pointer-events:none;">
+      <path d="M20 2H4C2.9 2 2 2.9 2 4v16l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 9H6V9h12v2zm0-3H6V6h12v2z"/>
+    </svg>
+  </a>
+
+  <!-- CALL -->
+  <a href="tel:+4591844006" class="call" title="Call Now" style="
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    text-decoration: none;
+    font-size: 28px;
+    background-color: #00c800;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  "
+  onmouseover="this.style.transform='scale(1.15)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.5)';" 
+  onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 6px rgba(0,0,0,0.3)';">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="width:24px; height:24px; fill:white; pointer-events:none;">
+      <path d="M6.62 10.79a15.464 15.464 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.11-.21c1.21.49 2.53.76 3.88.76.55 0 1 .45 1 1V20c0 .55-.45 1-1 
+               1-9.39 0-17-7.61-17-17 0-.55.45-1 
+               1-1h3.5c.55 0 1 .45 1 1 0 1.35.26 2.67.76 
+               3.88.14.27.09.6-.21.9l-2.2 2.21z"/>
+    </svg>
+  </a>
+   <!-- WHATSAPP -->
+<a href="https://wa.me/4591844006" class="whatsapp" title="Chat on WhatsApp" style="
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  text-decoration: none;
+  font-size: 28px;
+  background-color: #25D366;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+"
+onmouseover="this.style.transform='scale(1.15)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.5)';" 
+onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 6px rgba(0,0,0,0.3)';">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" style="width:24px; height:24px; fill:white; 
+  pointer-events:none;">
+    <path d="M16.002 3C9.373 3 4 8.373 4 15c0 2.65.774 5.108 2.105 7.164L4 29l7.071-2.057A11.912 11.912 0 0016.002 27c6.627 0 12-5.373 12-12S22.629 3 16.002 3zm5.868 16.422c-.249.698-1.453 1.335-2.002 1.421-.534.083-1.222.117-1.974-.123-.454-.144-1.04-.338-1.785-.665-3.141-1.368-5.18-4.56-5.341-4.777-.156-.217-1.275-1.697-1.275-3.237 0-1.54.807-2.298 1.094-2.613.287-.315.623-.394.832-.394.208 0 .416 0 .6.01.192.008.45-.073.704.537.249.6.847 2.074.922 2.223.073.149.122.323.025.52-.095.198-.145.322-.287.496-.145.174-.305.388-.435.52-.145.145-.296.303-.127.592.168.29.747 1.233 1.602 2.002 1.102.981 2.028 1.285 2.317 1.429.29.144.46.12.632-.073.17-.193.729-.85.923-1.141.194-.29.387-.24.65-.145.265.095 1.672.789 1.957.932.287.145.478.217.547.337.072.12.072.698-.177 1.396z"/>
+  </svg>
+</a>
+
+<!-- TELEGRAM -->
+<a href="https://t.me/+4591844006" class="telegram" title="Message on Telegram" style="
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  text-decoration: none;
+  font-size: 28px;
+  background-color: #0088cc;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+"
+onmouseover="this.style.transform='scale(1.15)'; this.style.boxShadow='0 4px 10px rgba(0,0,0,0.5)';" 
+onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 6px rgba(0,0,0,0.3)';">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" style="width:24px; height:24px; fill:white; 
+  pointer-events:none;">
+    <path d="M120 0C53.729 0 0 53.73 0 120c0 66.27 53.729 120 120 120 66.271 0 120-53.73 120-120C240 53.73 186.271 0 120 0zm58.834 78.088l-19.72 93.07c-1.487 6.682-5.435 8.34-11.01 5.186l-30.4-22.4-14.664 14.13c-1.62 1.62-2.976 2.976-6.086 2.976l2.18-30.9 56.208-50.727c2.44-2.18-0.537-3.38-3.78-1.2l-69.336 43.6-29.88-9.34c-6.49-2.027-6.682-6.49 1.342-9.622l116.656-45.004c5.373-1.98 10.07 1.2 8.34 9.62z"/>
+  </svg>
+</a>
+
+</div>
+
+
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"988480a13ef0abc6","version":"2025.9.1","r":1,"token":"88f48b9533c540d3bdd86e20d2327c1a","serverTiming":{"name":{"cfExtPri":true,"cfEdge":true,"cfOrigin":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}}}' crossorigin="anonymous"></script>
+</body>
+
+
+
+
+
+
+
+</html>
